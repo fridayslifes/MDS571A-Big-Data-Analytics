@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from docbase import (ACCENT, GREY, NAVY, ROLL, ROOT, SHOTS, SOFT, STUDENT,
-                     answer, between, bullet, closing, code_block, cover, figure,
+                     answer, between, bullet, code_block, cover, figure,
                      log, new_doc, para, table)
 
 
@@ -116,9 +116,6 @@ def doc1(doc):
            "slow to a crawl. Hadoop splits the file into blocks and lets many "
            "machines work on their own piece at the same time, which is the whole "
            "reason it exists.")
-
-    closing(doc, "This assignment is a single Word file with eight tasks and "
-                 "three questions. The figures above are the evidence for each task.")
 
 
 # ======================================================================
@@ -261,8 +258,6 @@ def doc2(doc):
            "proper per-node memory and core limits instead of the single-machine "
            "defaults used here.")
 
-    closing(doc, "The cluster is left stopped, as the checklist asks.")
-
 
 # ======================================================================
 # 3  Data characteristics
@@ -389,9 +384,6 @@ def doc3(doc):
            "the job has to scan the whole event history every time. Transactions "
            "and foreign keys are strong in the database and mostly absent in Hadoop.")
 
-    closing(doc, "The three source files, the dirty copy and the stream log are all "
-                 "kept in ~/bda/a3 inside the container.")
-
 
 # ======================================================================
 # 4  HDFS shell commands
@@ -493,9 +485,6 @@ def doc4(doc):
            "/tmp/hadoop-root/dfs/data/current/.../finalized/subdir0/subdir0/blk_* "
            "in this container, which is exactly what Assignment 5 digs out with "
            "find.")
-
-    closing(doc, "All twelve steps were run against the live cluster under "
-                 "/user/25122016/a4.")
 
 
 # ======================================================================
@@ -618,8 +607,6 @@ def doc5(doc):
            "small files, which HDFS accepts because it is not designed for small "
            "files in the first place.")
 
-    closing(doc, "The 300 MB test file is left in HDFS under /user/25122016/a5.")
-
 
 # ======================================================================
 # 6  Moving local files in and out
@@ -722,8 +709,6 @@ def doc6(doc):
            "data does not become a complete file, so the folder is left as it was "
            "before the attempt. Nothing is half-committed.")
 
-    closing(doc, "Quotas were cleared after the test so the folder is usable again.")
-
 
 # ======================================================================
 # 7  Streams, file types, distcp and YARN
@@ -819,9 +804,6 @@ def doc7(doc):
            "machine. For a few large files across many nodes distcp can use the "
            "whole cluster, and a failed task is retried automatically instead of "
            "leaving you with a half-finished copy.")
-
-    closing(doc, "The original and the distcp copy are both left in HDFS for "
-                 "comparison.")
 
 
 # ======================================================================
@@ -931,9 +913,6 @@ def doc8(doc):
            "great deal. It only works when the operation is both associative and "
            "commutative, which addition is. The example jar does use one, and I set "
            "it explicitly in my Java version with setCombinerClass.")
-
-    closing(doc, "Input, out1, out2, out3 and the two-reducer output are all left "
-                 "in HDFS.")
 
 
 # ======================================================================
@@ -1054,9 +1033,6 @@ def doc9(doc):
            "use advanced input formats, but the edit-compile-jar-run cycle is much "
            "slower to work in.")
 
-    closing(doc, "The failing application and the killed one are both left in "
-                 "YARN's history so the evidence can be re-checked.")
-
 
 # ======================================================================
 # 10  Large dataset: Linux vs Hadoop
@@ -1169,6 +1145,3 @@ def doc10(doc):
            "normally matches one block. One block therefore means one split and one "
            "map task. With a smaller block size or a bigger file, the split count "
            "goes up and so does the parallelism.")
-
-    closing(doc, "The dataset and both output files are kept in HDFS under "
-                 "/user/25122016/a10.")

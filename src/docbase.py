@@ -227,20 +227,8 @@ def cover(doc, number, title, unit, aim, tools, deliverables):
 
 
 def closing(doc, note):
-    doc.add_page_break()
-    doc.add_heading("Before submitting", 1)
-    para(doc, note, after=8)
-    table(doc, ["Check", "Status"], [
-        ["Name, roll number and date visible in the first screenshot",
-         "Yes, the strip at the top of every figure"],
-        ["Every figure has a number, a caption and a short explanation",
-         "Yes, Figs 1-4 or more in each document"],
-        ["Commands, output and prompt readable in one shot",
-         "Yes, cropped to the terminal only"],
-        ["Questions answered in my own words", "Yes, at the end"],
-        ["File named MDS571A_A<no>_<RollNo>_<Name>",
-         f"MDS571A_A{doc._mds_no}_{ROLL}_{STUDENT.replace(' ', '_')}.docx"],
-    ], widths=[4.3, 2.2], font=9)
+    """No-op: the brief does not require a submission checklist section."""
+    return
 
 
 def build(no, title, fn):
