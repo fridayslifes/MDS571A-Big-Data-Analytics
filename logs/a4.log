@@ -1,0 +1,308 @@
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:33:31 UTC 2026
+=== STEP 0: daemons ===
+41184 Jps
+5955 NodeManager
+35475 MRAppMaster
+5411 DataNode
+5604 SecondaryNameNode
+5835 ResourceManager
+5263 NameNode
+=== STEP 1: directory tree ===
+2026-11-28 17:33:31,522 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:32,062 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a10/input
+-rw-r--r--   1 root supergroup   21797903 2026-11-28 17:28 /user/25122016/a10/input/transactions.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10/input_bad
+-rw-r--r--   1 root supergroup   21798013 2026-11-28 17:29 /user/25122016/a10/input_bad/transactions_bad.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_products
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_products/_SUCCESS
+-rw-r--r--   1 root supergroup        550 2026-11-28 17:29 /user/25122016/a10/out_products/part-00000
+-rw-r--r--   1 root supergroup        550 2026-11-28 17:29 /user/25122016/a10/out_products/part-00001
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality/_SUCCESS
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality/part-00000
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality/part-00001
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality_bad
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality_bad/_SUCCESS
+-rw-r--r--   1 root supergroup        125 2026-11-28 17:29 /user/25122016/a10/out_quality_bad/part-00000
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_quality_bad/part-00001
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_revenue
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_revenue/_SUCCESS
+-rw-r--r--   1 root supergroup        130 2026-11-28 17:29 /user/25122016/a10/out_revenue/part-00000
+-rw-r--r--   1 root supergroup        130 2026-11-28 17:29 /user/25122016/a10/out_revenue/part-00001
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:33 /user/25122016/a4
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:21 /user/25122016/a4/archive
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:21 /user/25122016/a4/archive/sales_renamed.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:21 /user/25122016/a4/input
+-rw-r--r--   1 root supergroup      66584 2026-11-28 17:21 /user/25122016/a4/input/events.json
+-rw-r--r--   1 root supergroup      22607 2026-11-28 17:23 /user/25122016/a4/input/sales.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:33 /user/25122016/a4/output
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a5
+-rw-r--r--   2 root supergroup  314572800 2026-11-28 17:24 /user/25122016/a5/bs64.bin
+-rw-r--r--   1 root supergroup  314572800 2026-11-28 17:24 /user/25122016/a5/default.bin
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a6
+-rw-r--r--   1 root supergroup     173893 2026-11-28 17:24 /user/25122016/a6/app.log
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:22 /user/25122016/a6/blob50.bin
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:24 /user/25122016/a6/blob50b.bin
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a6/data
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:24 /user/25122016/a6/data/blob50.bin
+-rw-r--r--   1 root supergroup         39 2026-11-28 17:22 /user/25122016/a6/notes.txt
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a6/quota
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:22 /user/25122016/a6/quota/f1.csv
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:22 /user/25122016/a6/quota/f2.csv
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:22 /user/25122016/a6/quota/f3.csv
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:24 /user/25122016/a6/sales.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:25 /user/25122016/a7
+-rw-r--r--   1 root supergroup         11 2026-11-28 17:25 /user/25122016/a7/hello.txt
+-rw-r--r--   1 root supergroup     124009 2026-11-28 17:25 /user/25122016/a7/numbers.bz2
+-rw-r--r--   1 root supergroup     215157 2026-11-28 17:25 /user/25122016/a7/numbers.gz
+-rw-r--r--   1 root supergroup     588895 2026-11-28 17:25 /user/25122016/a7/numbers.txt
+-rw-r--r--   1 root supergroup         25 2026-11-28 17:25 /user/25122016/a7/proc_count.txt
+-rw-r--r--   1 root supergroup        469 2026-11-28 17:25 /user/25122016/a7/stream1.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a7_copy
+-rw-r--r--   1 root supergroup         11 2026-11-28 17:25 /user/25122016/a7_copy/hello.txt
+-rw-r--r--   1 root supergroup     124009 2026-11-28 17:25 /user/25122016/a7_copy/numbers.bz2
+-rw-r--r--   1 root supergroup     215157 2026-11-28 17:26 /user/25122016/a7_copy/numbers.gz
+-rw-r--r--   1 root supergroup     588895 2026-11-28 17:25 /user/25122016/a7_copy/numbers.txt
+-rw-r--r--   1 root supergroup         25 2026-11-28 17:25 /user/25122016/a7_copy/proc_count.txt
+-rw-r--r--   1 root supergroup        469 2026-11-28 17:25 /user/25122016/a7_copy/stream1.csv
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a8
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a8/input
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/one.txt
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/three.txt
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/two.txt
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out1
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out1/_SUCCESS
+-rw-r--r--   1 root supergroup        373 2026-11-28 17:26 /user/25122016/a8/out1/part-r-00000
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out2
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out2/_SUCCESS
+-rw-r--r--   1 root supergroup        373 2026-11-28 17:26 /user/25122016/a8/out2/part-r-00000
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out3
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out3/_SUCCESS
+-rw-r--r--   1 root supergroup         82 2026-11-28 17:26 /user/25122016/a8/out3/part-r-00000
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out1
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out1/_SUCCESS
+-rw-r--r--   1 root supergroup        373 2026-11-28 17:27 /user/25122016/a9/out1/part-00000
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_fail
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_kill
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_kill/_temporary
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_kill/_temporary/1
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out_maponly
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out_maponly/_SUCCESS
+-rw-r--r--   1 root supergroup      17073 2026-11-28 17:27 /user/25122016/a9/out_maponly/part-00000
+-rw-r--r--   1 root supergroup      17073 2026-11-28 17:27 /user/25122016/a9/out_maponly/part-00001
+-rw-r--r--   1 root supergroup      17073 2026-11-28 17:27 /user/25122016/a9/out_maponly/part-00002
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_report
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:28 /user/25122016/a9/out_report/_SUCCESS
+-rw-r--r--   1 root supergroup        373 2026-11-28 17:28 /user/25122016/a9/out_report/part-00000
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out_shell
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:27 /user/25122016/a9/out_shell/_SUCCESS
+-rw-r--r--   1 root supergroup         25 2026-11-28 17:27 /user/25122016/a9/out_shell/part-00000
+=== STEP 2: upload ===
+2026-11-28 17:33:32,565 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+put: `/user/25122016/a4/input/sales.csv': File exists
+2026-11-28 17:33:33,064 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+copyFromLocal: `/user/25122016/a4/input/events.json': File exists
+2026-11-28 17:33:33,561 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 2 items
+-rw-r--r--   1 root supergroup      66584 2026-11-28 17:21 /user/25122016/a4/input/events.json
+-rw-r--r--   1 root supergroup      22607 2026-11-28 17:23 /user/25122016/a4/input/sales.csv
+=== STEP 3: read ===
+--cat--
+2026-11-28 17:33:34,026 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+id,name,city,amount
+1,cust1,City1,529
+2,cust2,City2,1399
+3,cust3,City3,2380
+4,cust4,City4,3150
+cat: Unable to write to output stream.
+--tail--
+2026-11-28 17:33:34,591 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+8,cust958,City8,3971
+959,cust959,City9,1755
+960,cust960,City0,4865
+961,cust961,City1,4707
+962,cust962,City2,517
+963,cust963,City3,2095
+964,cust964,City4,3247
+965,cust965,City5,758
+966,cust966,City6,1352
+967,cust967,City7,1924
+968,cust968,City8,4454
+969,cust969,City9,3601
+970,cust970,City0,685
+971,cust971,City1,841
+972,cust972,City2,4120
+973,cust973,City3,87
+974,cust974,City4,163
+975,cust975,City5,1129
+976,cust976,City6,271
+977,cust977,City7,3256
+978,cust978,City8,1100
+979,cust979,City9,2836
+980,cust980,City0,2406
+981,cust981,City1,204
+982,cust982,City2,892
+983,cust983,City3,357
+984,cust984,City4,2079
+985,cust985,City5,4978
+986,cust986,City6,2853
+987,cust987,City7,1714
+988,cust988,City8,2301
+989,cust989,City9,3377
+990,cust990,City0,1490
+991,cust991,City1,3084
+992,cust992,City2,3820
+993,cust993,City3,4467
+994,cust994,City4,3013
+995,cust995,City5,190
+996,cust996,City6,93
+997,cust997,City7,1409
+998,cust998,City8,140
+999,cust999,City9,2792
+1000,cust1000,City0,2504
+1001,cust1001,City1,4321
+1001,cust1001,City1,4321
+--pipe head--
+2026-11-28 17:33:35,105 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+{"id":1,"user":"u1","event":"click","ts":"2026-11-28T15:33:18"}
+{"id":2,"user":"u2","event":"click","ts":"2026-11-28T15:33:18"}
+{"id":3,"user":"u3","event":"click","ts":"2026-11-28T15:33:18"}
+cat: Unable to write to output stream.
+=== STEP 4: copy, move, rename ===
+2026-11-28 17:33:35,635 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:36,187 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+mv: `/user/25122016/a4/archive/sales_renamed.csv': File exists
+2026-11-28 17:33:36,639 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:21 /user/25122016/a4/archive/sales_renamed.csv
+=== STEP 5: download and verify ===
+2026-11-28 17:33:37,087 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:37,613 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+c601b3d69b03a5d7da1136e09e9d12f6  sales.csv
+571fa0abb8458b737f5fa5368788b85d  /root/bda/a4/download/sales.csv
+=== STEP 6: getmerge ===
+2026-11-28 17:33:38,145 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2003 /root/bda/a4/merged.txt
+=== STEP 7: appendToFile ===
+2026-11-28 17:33:38,674 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:39,198 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1004
+2026-11-28 17:33:39,709 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+cust959,City9,1755
+960,cust960,City0,4865
+961,cust961,City1,4707
+962,cust962,City2,517
+963,cust963,City3,2095
+964,cust964,City4,3247
+965,cust965,City5,758
+966,cust966,City6,1352
+967,cust967,City7,1924
+968,cust968,City8,4454
+969,cust969,City9,3601
+970,cust970,City0,685
+971,cust971,City1,841
+972,cust972,City2,4120
+973,cust973,City3,87
+974,cust974,City4,163
+975,cust975,City5,1129
+976,cust976,City6,271
+977,cust977,City7,3256
+978,cust978,City8,1100
+979,cust979,City9,2836
+980,cust980,City0,2406
+981,cust981,City1,204
+982,cust982,City2,892
+983,cust983,City3,357
+984,cust984,City4,2079
+985,cust985,City5,4978
+986,cust986,City6,2853
+987,cust987,City7,1714
+988,cust988,City8,2301
+989,cust989,City9,3377
+990,cust990,City0,1490
+991,cust991,City1,3084
+992,cust992,City2,3820
+993,cust993,City3,4467
+994,cust994,City4,3013
+995,cust995,City5,190
+996,cust996,City6,93
+997,cust997,City7,1409
+998,cust998,City8,140
+999,cust999,City9,2792
+1000,cust1000,City0,2504
+1001,cust1001,City1,4321
+1001,cust1001,City1,4321
+1001,cust1001,City1,4321
+=== STEP 8: space and metadata ===
+2026-11-28 17:33:40,211 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+65.0 K  65.0 K  /user/25122016/a4/input/events.json
+22.1 K  22.1 K  /user/25122016/a4/input/sales.csv
+2026-11-28 17:33:40,679 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Filesystem                Size     Used  Available  Use%
+hdfs://localhost:9000  452.1 G  805.1 M    416.2 G    0%
+2026-11-28 17:33:41,144 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+        none             inf            none             inf            1            2              89216 /user/25122016/a4/input
+2026-11-28 17:33:41,596 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+sales.csv 22632 1 134217728
+2026-11-28 17:33:42,054 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/user/25122016/a4/input/sales.csv	MD5-of-0MD5-of-512CRC32C	00000200000000000000000097d2c21c636ffe24f950b6e247c502c9
+=== STEP 9: permissions ===
+2026-11-28 17:33:42,562 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:43,010 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:43,458 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:43,912 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 3 items
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:21 /user/25122016/a4/archive
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:21 /user/25122016/a4/input
+drwxr-x---   - root root                0 2026-11-28 17:33 /user/25122016/a4/output
+=== STEP 10: replication ===
+2026-11-28 17:33:44,377 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Replication 1 set: /user/25122016/a4/input/sales.csv
+Waiting for /user/25122016/a4/input/sales.csv ... done
+2026-11-28 17:33:44,857 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-rw-r--r--   1 root supergroup      22632 2026-11-28 17:33 /user/25122016/a4/input/sales.csv
+=== STEP 11: delete and trash ===
+2026-11-28 17:33:45,308 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:45,849 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Deleted /user/25122016/a4/output/extra.txt
+2026-11-28 17:33:46,760 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Deleted /user/25122016/a4/output
+2026-11-28 17:33:47,222 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+put: `/user/25122016/a4/output/temp.txt': No such file or directory: `hdfs://localhost:9000/user/25122016/a4/output/temp.txt'
+2026-11-28 17:33:47,685 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+rm: `/user/25122016/a4/output/temp.txt': No such file or directory
+2026-11-28 17:33:48,128 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+ls: `/user/25122016/a4/output': No such file or directory
+=== STEP 12: help ===
+2026-11-28 17:33:48,575 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Usage: hadoop fs [generic options]
+	[-appendToFile [-n] <localsrc> ... <dst>]
+	[-cat [-ignoreCrc] <src> ...]
+	[-checksum [-v] <src> ...]
+	[-chgrp [-R] GROUP PATH...]
+	[-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...]
+	[-chown [-R] [OWNER][:[GROUP]] PATH...]
+	[-concat <target path> <src path> <src path> ...]
+	[-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+	[-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+	[-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...]
+	[-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>]
+	[-createSnapshot <snapshotDir> [<snapshotName>]]
+	[-deleteSnapshot <snapshotDir> <snapshotName>]
+	[-df [-h] [<path> ...]]
+	[-du [-s] [-h] [-v] [-x] <path> ...]
+	[-expunge [-immediate] [-fs <path>]]
+	[-find <path> ... <expression> ...]
+	[-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+	[-getfacl [-R] <path>]
+	[-getfattr [-R] {-n name | -d} [-e en] <path>]
+	[-getmerge [-nl] [-skip-empty-file] <src> <localdst>]
+	[-head <file>]
+	[-help [cmd ...]]
+	[-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]]
+-- usage ls --
+2026-11-28 17:33:48,800 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Usage: hadoop fs [generic options] -ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]

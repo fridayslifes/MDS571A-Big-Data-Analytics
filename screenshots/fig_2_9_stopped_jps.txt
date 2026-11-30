@@ -1,0 +1,10 @@
+Sat Nov 28 16:25:14 UTC 2026
+-- stopping --
+Stopping resourcemanager
+WARNING: resourcemanager did not stop gracefully after 5 seconds: Trying to kill with kill -9
+ERROR: Unable to kill 3817
+Stopping secondary namenodes [ubuntu-hadoop]
+ubuntu-hadoop: WARNING: secondarynamenode did not stop gracefully after 5 seconds: Trying to kill with kill -9
+ubuntu-hadoop: ERROR: Unable to kill 3586
+2026-11-28 16:26:07,058 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+4361 Jps

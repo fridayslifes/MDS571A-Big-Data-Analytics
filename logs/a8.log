@@ -1,0 +1,101 @@
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:26:04 UTC 2026
+=== STEP 1: input files ===
+  180 input/one.txt
+  180 input/three.txt
+  180 input/two.txt
+  540 total
+2026-11-28 17:26:04,732 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:26:05,243 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:26:05,878 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 3 items
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/one.txt
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/three.txt
+-rw-r--r--   1 root supergroup      12393 2026-11-28 17:26 /user/25122016/a8/input/two.txt
+2026-11-28 17:26:06,377 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+big data big ideas with hadoop big data and mapreduce lesson 1 data
+big data big ideas with hadoop big data and mapreduce lesson 2 data
+big data big ideas with hadoop big data and mapreduce lesson 3 data
+=== STEP 2: built-in wordcount ===
+2026-11-28 17:26:07,450 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+=== STEP 4: result files and top 10 ===
+2026-11-28 17:26:18,984 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 2 items
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:26 /user/25122016/a8/out1/_SUCCESS
+-rw-r--r--   1 root supergroup        373 2026-11-28 17:26 /user/25122016/a8/out1/part-r-00000
+2026-11-28 17:26:19,560 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+data	1620
+big	1620
+with	540
+mapreduce	540
+lesson	540
+ideas	540
+hadoop	540
+and	540
+9	9
+8	9
+=== STEP 5: rerun error ===
+	at org.apache.hadoop.util.ProgramDriver.run(ProgramDriver.java:144)
+	at org.apache.hadoop.examples.ExampleDriver.main(ExampleDriver.java:74)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.hadoop.util.RunJar.run(RunJar.java:328)
+	at org.apache.hadoop.util.RunJar.main(RunJar.java:241)
+=== STEP 6: two reducers ===
+2026-11-28 17:26:21,485 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+ls: `/user/25122016/a8/out_2red': No such file or directory
+-- words appearing in both parts --
+2026-11-28 17:26:22,015 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+cat: `/user/25122016/a8/out_2red/part-*': No such file or directory
+=== STEP 7: local verification ===
+   1620 data
+   1620 big
+    540 with
+    540 mapreduce
+    540 lesson
+    540 ideas
+    540 hadoop
+    540 and
+      9 9
+      9 8
+=== STEP 8: own Java WordCount ===
+2026-11-28 17:26:36,008 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+data	1620
+big	1620
+with	540
+mapreduce	540
+lesson	540
+=== STEP 9: case-insensitive, ignore words shorter than 3 ===
+-- diff of the two Java outputs --
+2026-11-28 17:26:51,442 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:26:51,460 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1,60d0
+< 1	9
+< 10	9
+< 11	9
+< 12	9
+< 13	9
+< 14	9
+< 15	9
+< 16	9
+< 17	9
+< 18	9
+< 19	9
+< 2	9
+< 20	9
+< 21	9
+< 22	9
+< 23	9
+< 24	9
+< 25	9
+< 26	9
+=== STEP 10: YARN job list ===
+2026-11-28 17:26:52,086 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):4
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1795886415541_0001	              distcp	           MAPREDUCE	      root	   default	          FINISHED	         SUCCEEDED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1795886415541_0001
+application_1795886415541_0002	          word count	           MAPREDUCE	      root	   default	          FINISHED	         SUCCEEDED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1795886415541_0002
+application_1795886415541_0003	          word count	           MAPREDUCE	      root	   default	          FINISHED	         SUCCEEDED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1795886415541_0003
+application_1795886415541_0004	          word count	           MAPREDUCE	      root	   default	          FINISHED	         SUCCEEDED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1795886415541_0004

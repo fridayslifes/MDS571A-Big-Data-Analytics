@@ -1,0 +1,201 @@
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:20:59 UTC 2026
+=== STEP 1: system checks ===
+Linux ubuntu-hadoop 7.0.14-linuxkit #1 SMP PREEMPT Fri Sep 18 10:19:32 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         453G   12G  419G   3% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/vda1       453G   12G  419G   3% /etc/hosts
+tmpfs           4.0K     0  4.0K   0% /proc/scsi
+               total        used        free      shared  buff/cache   available
+Mem:            7934        2648        1688           0        3597        5087
+Swap:           1023          20        1003
+10
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (build 1.8.0_514-8u514-b01~us1-0ubuntu1~22.04.1-b01)
+OpenJDK 64-Bit Server VM (build 25.514-b01, mixed mode)
+=== STEP 2: workspace and dataset ===
+1001 sales.csv
+=== STEP 3: navigate and inspect ===
+/root/bda/a1
+total 48K
+-rw-r--r-- 1 root root  25 Nov 28 15:46 extra.txt
+-rw-r--r-- 1 root root  30 Nov 28 15:33 notes.txt
+-rw-r--r-- 1 root root 14K Nov 28 15:33 report.txt
+-rwxr----- 1 root root 23K Nov 28 17:20 sales.csv
+.:
+extra.txt
+notes.txt
+report.txt
+sales.csv
+id,name,city,amount
+1,cust1,City1,529
+2,cust2,City2,1399
+3,cust3,City3,2380
+4,cust4,City4,3150
+996,cust996,City6,93
+997,cust997,City7,1409
+998,cust998,City8,140
+999,cust999,City9,2792
+1000,cust1000,City0,2504
+1001 sales.csv
+sales.csv: CSV text
+=== STEP 4: copy, move, rename ===
+total 24K
+-rwxr----- 1 root root 23K Nov 28 17:20 sales_renamed.csv
+removing backup folder with rm -r:
+total 48K
+-rw-r--r-- 1 root root  25 Nov 28 15:46 extra.txt
+-rw-r--r-- 1 root root  30 Nov 28 15:33 notes.txt
+-rw-r--r-- 1 root root 14K Nov 28 15:33 report.txt
+-rwxr----- 1 root root 23K Nov 28 17:20 sales.csv
+=== STEP 5: permissions ===
+-rwxr----- 1 root root 22557 Nov 28 17:20 sales.csv
+  File: sales.csv
+  Size: 22557     	Blocks: 48         IO Block: 4096   regular file
+Device: 35h/53d	Inode: 131415      Links: 1
+Access: (0740/-rwxr-----)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-11-28 17:20:59.598672005 +0000
+Modify: 2026-11-28 17:20:59.597672005 +0000
+Change: 2026-11-28 17:20:59.611672005 +0000
+ Birth: 2026-11-28 17:20:59.592357672 +0000
+=== STEP 6a: grep City3 ===
+3,cust3,City3,2380
+13,cust13,City3,201
+23,cust23,City3,3626
+33,cust33,City3,934
+43,cust43,City3,436
+53,cust53,City3,410
+63,cust63,City3,889
+73,cust73,City3,696
+83,cust83,City3,2511
+93,cust93,City3,171
+103,cust103,City3,3248
+113,cust113,City3,280
+123,cust123,City3,829
+133,cust133,City3,4371
+143,cust143,City3,1974
+153,cust153,City3,2520
+163,cust163,City3,73
+173,cust173,City3,4754
+183,cust183,City3,2866
+193,cust193,City3,13
+=== STEP 6b: cut city and amount ===
+city,amount
+City1,529
+City2,1399
+City3,2380
+City4,3150
+City5,3851
+City6,3991
+City7,3171
+City8,4861
+City9,906
+City0,2917
+City1,496
+City2,4990
+City3,201
+City4,3321
+City5,1634
+City6,788
+City7,86
+City8,4981
+City9,2392
+=== STEP 6c: top 5 amounts ===
+321,cust321,City1,4998
+12,cust12,City2,4990
+753,cust753,City3,4982
+18,cust18,City8,4981
+823,cust823,City3,4979
+=== STEP 6d: customers per city ===
+    100 City0
+    100 City1
+    100 City2
+    100 City3
+    100 City4
+    100 City5
+    100 City6
+    100 City7
+    100 City8
+    100 City9
+=== STEP 6e: total amount ===
+2355425
+=== STEP 7: redirect to report.txt ===
+appending a closing line with >>
+City3 rows:
+3,cust3,City3,2380
+13,cust13,City3,201
+23,cust23,City3,3626
+33,cust33,City3,934
+43,cust43,City3,436
+53,cust53,City3,410
+63,cust63,City3,889
+73,cust73,City3,696
+83,cust83,City3,2511
+93,cust93,City3,171
+103,cust103,City3,3248
+113,cust113,City3,280
+123,cust123,City3,829
+133,cust133,City3,4371
+143,cust143,City3,1974
+153,cust153,City3,2520
+163,cust163,City3,73
+173,cust173,City3,4754
+183,cust183,City3,2866
+... (report.txt total lines: 1123)
+less demonstration (first screen):
+City3 rows:
+3,cust3,City3,2380
+13,cust13,City3,201
+23,cust23,City3,3626
+33,cust33,City3,934
+43,cust43,City3,436
+53,cust53,City3,410
+63,cust63,City3,889
+73,cust73,City3,696
+83,cust83,City3,2511
+=== STEP 8: processes and editor ===
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 16:19 ?        00:00:00 sleep infinity
+root           7       0  0 16:19 ?        00:00:00 socat TCP-LISTEN:18088,fork,reuseaddr TCP:127.0.0.1:8088
+root         434       1  0 16:20 ?        00:00:07 [java] <defunct>
+root        1382       1  0 16:22 ?        00:00:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root        1510       1  0 16:22 ?        00:00:02 [java] <defunct>
+root        1656       1  0 16:22 ?        00:00:01 [java] <defunct>
+root        1832       1  0 16:22 ?        00:00:01 [java] <defunct>
+root        2137       1  0 16:23 ?        00:00:03 [java] <defunct>
+root        3247       1  0 16:24 ?        00:00:02 [java] <defunct>
+root        3394       1  0 16:24 ?        00:00:05 [java] <defunct>
+root        3586       1  0 16:24 ?        00:00:01 [java] <defunct>
+root        3817       1  0 16:24 ?        00:00:04 [java] <defunct>
+root        4134       1  0 16:24 ?        00:00:02 [java] <defunct>
+root        5263       1  5 17:20 ?        00:00:02 /usr/lib/jvm/java-8-openjdk-arm64/bin/java -Dproc_namenode -Djava.net.preferIPv4Stack=true -Dhdfs.audit.logger=INFO,NullAppender -Dhadoop.security.logger=INFO,RFAS -Dyarn.log.dir=/opt/hadoop/logs -Dyarn.log.file=hadoop-root-namenode-ubuntu-hadoop.log -Dyarn.home.dir=/opt/hadoop -Dyarn.root.logger=INFO,console -Djava.library.path=/opt/hadoop/lib/native -Dhadoop.log.dir=/opt/hadoop/logs -Dhadoop.log.file=hadoop-root-namenode-ubuntu-hadoop.log -Dhadoop.home.dir=/opt/hadoop -Dhadoop.id.str=root -Dhadoop.root.logger=INFO,RFA -Dhadoop.policy.file=hadoop-policy.xml org.apache.hadoop.hdfs.server.namenode.NameNode
+top - 17:20:59 up  2:02,  0 users,  load average: 0.19, 0.07, 0.02
+Tasks:  22 total,   1 running,  11 sleeping,   0 stopped,  10 zombie
+%Cpu(s):  0.0 us,  0.6 sy,  0.0 ni, 99.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   7934.1 total,   1686.2 free,   2649.5 used,   3598.5 buff/cache
+MiB Swap:   1024.0 total,   1003.3 free,     20.7 used.   5085.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   5835 root      20   0 4072568 734932  28196 S   6.2   9.0   0:06.07 java
+      1 root      20   0    2236   1048    964 S   0.0   0.0   0:00.00 sleep
+      7 root      20   0   10044   3912   3216 S   0.0   0.0   0:00.01 socat
+    434 root      20   0       0      0      0 Z   0.0   0.0   0:07.42 java
+   1382 root      20   0   15348   5464   3884 S   0.0   0.1   0:00.00 sshd
+   1510 root      20   0       0      0      0 Z   0.0   0.0   0:02.13 java
+   1656 root      20   0       0      0      0 Z   0.0   0.0   0:01.53 java
+   1832 root      20   0       0      0      0 Z   0.0   0.0   0:01.64 java
+edited with vi-style terminal

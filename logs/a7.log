@@ -1,0 +1,130 @@
+2026-11-28 17:25:11,261 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:25:11 UTC 2026
+=== STEP 1: stdin upload ===
+2026-11-28 17:25:11,845 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:12,432 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+hello hdfs
+=== STEP 2: pipe 100000 numbers ===
+2026-11-28 17:25:13,002 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:13,574 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+575.1 K  575.1 K  /user/25122016/a7/numbers.txt
+2026-11-28 17:25:14,062 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+100000
+=== STEP 3: pipe a linux pipeline ===
+2026-11-28 17:25:14,628 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:15,190 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+      1 UID
+     25 root
+=== STEP 4: live stream into HDFS ===
+2026-11-28 17:25:15,748 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:36,021 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+17:25:15,sensor1,78
+17:25:16,sensor3,38
+17:25:17,sensor1,80
+17:25:18,sensor3,64
+17:25:19,sensor3,54
+2026-11-28 17:25:36,608 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+20
+=== STEP 5: append a stream ===
+2026-11-28 17:25:37,164 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:37,742 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+30
+2026-11-28 17:25:38,285 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+17:25:15,sensor1,78
+17:25:16,sensor3,38
+17:25:17,sensor1,80
+17:25:18,sensor3,64
+17:25:19,sensor3,54
+17:25:20,sensor1,5
+17:25:21,sensor4,75
+17:25:22,sensor0,99
+17:25:23,sensor1,90
+17:25:24,sensor3,44
+17:25:25,sensor2,63
+17:25:26,sensor2,48
+17:25:27,sensor4,91
+17:25:28,sensor4,14
+17:25:29,sensor0,34
+17:25:30,sensor2,80
+17:25:31,sensor1,85
+17:25:32,sensor4,54
+17:25:33,sensor2,53
+17:25:34,sensor0,60
+900001
+900002
+900003
+900004
+900005
+900006
+900007
+900008
+900009
+900010
+=== STEP 6: stream out and aggregate ===
+2026-11-28 17:25:38,853 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+5.00005e+09
+=== STEP 7: gzip and bzip2 in HDFS ===
+2026-11-28 17:25:39,441 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:40,023 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:25:40,579 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+575.1 K  575.1 K  /user/25122016/a7/numbers.txt
+210.1 K  210.1 K  /user/25122016/a7/numbers.gz
+121.1 K  121.1 K  /user/25122016/a7/numbers.bz2
+--text on gzip--
+2026-11-28 17:25:41,089 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1
+2
+3
+text: Unable to write to output stream.
+--text on bzip2--
+2026-11-28 17:25:41,691 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+1
+2
+3
+text: Unable to write to output stream.
+--cat on gzip (binary) --
+2026-11-28 17:25:42,288 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+00000000: 1f8b 0800 0000 0000 0003 24dd 4982 232b  ..........$.I.#+
+00000010: b005 d179 ae46 de02 fbdf 5885 594d 6a24  ...y.F....X.YMj$
+00000020: 7ea3 7b5f 4a71 044e                      ~.{_Jq.N
+cat: Unable to write to output stream.
+=== STEP 8: file type inspection ===
+2026-11-28 17:25:42,830 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-rw-r--r--   1 root supergroup     588895 2026-11-28 17:25 /user/25122016/a7/numbers.txt
+-rw-r--r--   1 root supergroup     215157 2026-11-28 17:25 /user/25122016/a7/numbers.gz
+-rw-r--r--   1 root supergroup     124009 2026-11-28 17:25 /user/25122016/a7/numbers.bz2
+--file - on streams--
+2026-11-28 17:25:43,321 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/dev/stdin: ASCII text
+2026-11-28 17:25:43,903 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/dev/stdin: gzip compressed data, from Unix
+2026-11-28 17:25:44,527 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/dev/stdin: bzip2 compressed data, block size = 900k
+--first bytes--
+2026-11-28 17:25:45,247 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+00000000: 1f8b 0800 0000 0000 0003 24dd 4982 232b  ..........$.I.#+
+00000010: b005 d179                                ...y
+cat: Unable to write to output stream.
+=== STEP 9: distcp ===
+2026-11-28 17:25:46,393 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:26:03,100 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 6 items
+-rw-r--r--   1 root supergroup         11 2026-11-28 17:25 /user/25122016/a7_copy/hello.txt
+-rw-r--r--   1 root supergroup     124009 2026-11-28 17:25 /user/25122016/a7_copy/numbers.bz2
+-rw-r--r--   1 root supergroup     215157 2026-11-28 17:26 /user/25122016/a7_copy/numbers.gz
+-rw-r--r--   1 root supergroup     588895 2026-11-28 17:25 /user/25122016/a7_copy/numbers.txt
+-rw-r--r--   1 root supergroup         25 2026-11-28 17:25 /user/25122016/a7_copy/proc_count.txt
+-rw-r--r--   1 root supergroup        469 2026-11-28 17:25 /user/25122016/a7_copy/stream1.csv
+=== STEP 10: YARN lists ===
+2026-11-28 17:26:03,671 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+ubuntu-hadoop:33849	        RUNNING	ubuntu-hadoop:8042	                           2
+2026-11-28 17:26:04,022 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Total number of applications (application-types: [], states: [SUBMITTED, ACCEPTED, RUNNING] and tags: []):0
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+2026-11-28 17:26:04,367 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Total number of applications (application-types: [], states: [NEW, NEW_SAVING, SUBMITTED, ACCEPTED, RUNNING, FINISHED, FAILED, KILLED] and tags: []):1
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1795886415541_0001	              distcp	           MAPREDUCE	      root	   default	          FINISHED	         SUCCEEDED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1795886415541_0001

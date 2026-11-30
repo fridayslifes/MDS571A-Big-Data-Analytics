@@ -1,0 +1,122 @@
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:28:48 UTC 2026
+=== STEP 1: generate 1,000,000 rows ===
+-rw-r--r-- 1 root root 21M Nov 28 17:28 transactions.csv
+1000000 transactions.csv
+1,S00,P032,4,428
+2,S04,P025,4,864
+3,S06,P002,2,767
+=== STEP 2: upload and blocks ===
+2026-11-28 17:28:48,769 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:28:49,412 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:28:50,156 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Connecting to namenode via http://localhost:9870/fsck?ugi=root&files=1&blocks=1&path=%2Fuser%2F25122016%2Fa10%2Finput%2Ftransactions.csv
+FSCK started by root (auth:SIMPLE) from /127.0.0.1 for path /user/25122016/a10/input/transactions.csv at Sat Nov 28 17:28:50 GMT 2026
+
+/user/25122016/a10/input/transactions.csv 21797903 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1956985016-172.17.0.2-1795883075578:blk_1073741992_1171 len=21797903 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			0
+=== STEP 3: job 1 mapper/reducer, local test ===
+-- local test on first 1000 rows --
+S00	80955
+S01	75842
+S02	73863
+S03	75048
+S04	77412
+S05	52248
+S06	73682
+S07	87448
+S08	74479
+S09	56154
+=== STEP 4: job 1 on Hadoop (timed) ===
+real	0m15.757s
+user	0m2.575s
+sys	0m0.240s
+-- first 20 result lines --
+2026-11-28 17:29:07,160 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+S00	75754641
+S01	75578971
+S02	75606885
+S03	75039528
+S04	75452778
+S05	75549660
+S06	76405717
+S07	76260535
+S08	75762415
+S09	75563614
+S10	76120821
+S11	75891635
+S12	75787792
+S13	75894233
+S14	75885500
+S15	75059924
+S16	76156029
+S17	74872542
+S18	75580303
+S19	75935245
+-- part files --
+2026-11-28 17:29:07,866 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 3 items
+-rw-r--r--   1 root supergroup          0 2026-11-28 17:29 /user/25122016/a10/out_revenue/_SUCCESS
+-rw-r--r--   1 root supergroup        130 2026-11-28 17:29 /user/25122016/a10/out_revenue/part-00000
+-rw-r--r--   1 root supergroup        130 2026-11-28 17:29 /user/25122016/a10/out_revenue/part-00001
+=== STEP 5: job 2 top products ===
+-- top 10 products --
+2026-11-28 17:29:24,163 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+P040	30964
+P044	30637
+P034	30572
+P079	30571
+P082	30548
+P015	30508
+P064	30455
+P070	30417
+P058	30401
+P098	30380
+=== STEP 6: job 3 data quality ===
+bad rows found in clean data:
+2026-11-28 17:29:36,699 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+0
+-- adding 5 bad rows --
+2026-11-28 17:29:38,133 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:29:38,764 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+bad rows found:
+2026-11-28 17:29:50,394 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+999999,S01,P001,9,10	
+	
+1000000,S02,P002,0,50	
+	
+1000001,S03,P003,7,10	
+	
+1000002,S04,P004,2,5	
+	
+1000003,S05,P005,-1,100	
+	
+2026-11-28 17:29:51,112 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+10
+=== STEP 7: Linux timing and diff ===
+
+real	0m0.110s
+user	0m0.100s
+sys	0m0.010s
+local result:
+S00	75754641
+S01	75578971
+S02	75606885
+S03	75039528
+S04	75452778
+2026-11-28 17:29:51,903 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-- diff --
+Files /dev/fd/63 and /dev/fd/62 are identical
+=== STEP 8: comparison values ===
+input size: 21M, rows: 1000000
+2026-11-28 17:29:52,644 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+map tasks: 20 output parts, reducers: 2
+ 20 local_out.txt
+ 20 hadoop_out.txt
+ 40 total

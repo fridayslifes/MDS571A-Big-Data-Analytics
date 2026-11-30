@@ -1,0 +1,125 @@
+Name: Praveen Kumar | Roll: 25122016
+Sat Nov 28 17:33:48 UTC 2026
+=== STEP 1: four local files and md5 ===
+c601b3d69b03a5d7da1136e09e9d12f6  sales.csv
+9414bb708178ddb0961f71ddd8074f63  notes.txt
+085068dfb08943b5c2db9dda94b7d009  app.log
+77aa8eb7de4e2568bf7bc2361df5e0b4  data/blob50.bin
+-rw-r--r-- 1 root root 170K Nov 28 17:33 app.log
+-rw-r--r-- 1 root root  50M Nov 28 17:33 data/blob50.bin
+-rw-r--r-- 1 root root   39 Nov 28 17:33 notes.txt
+-rwxr----- 1 root root  23K Nov 28 17:33 sales.csv
+=== STEP 2: three upload commands ===
+2026-11-28 17:33:50,257 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-- before moveFromLocal --
+-rw-r--r-- 1 root root 39 Nov 28 17:33 notes.txt
+2026-11-28 17:33:50,723 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:51,289 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:51,841 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+moveFromLocal: `/user/25122016/a6/blob50.bin': File exists
+-- after moveFromLocal --
+total 50M
+-rw-r--r-- 1 root root 50M Nov 28 17:33 blob50.bin
+notes.txt still local:
+-rw-r--r-- 1 root root 39 Nov 28 17:33 notes.txt
+2026-11-28 17:33:52,351 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+moveFromLocal: `/user/25122016/a6/notes.txt': File exists
+-- notes.txt after move --
+-rw-r--r-- 1 root root 39 Nov 28 17:33 notes.txt
+2026-11-28 17:33:52,848 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Found 7 items
+-rw-r--r--   1 root supergroup     173893 2026-11-28 17:33 /user/25122016/a6/app.log
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:22 /user/25122016/a6/blob50.bin
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:24 /user/25122016/a6/blob50b.bin
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a6/data
+-rw-r--r--   1 root supergroup         39 2026-11-28 17:22 /user/25122016/a6/notes.txt
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:24 /user/25122016/a6/quota
+-rw-r--r--   1 root supergroup      22557 2026-11-28 17:33 /user/25122016/a6/sales.csv
+=== STEP 3: -f overwrite and error ===
+2026-11-28 17:33:53,311 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+now without -f:
+2026-11-28 17:33:53,855 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+put: `/user/25122016/a6/sales.csv': File exists
+=== STEP 4: upload a directory ===
+2026-11-28 17:33:54,309 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:54,924 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+-rw-r--r--   1 root supergroup   52428800 2026-11-28 17:33 /user/25122016/a6/data/blob50.bin
+=== STEP 5: download and verify ===
+2026-11-28 17:33:55,403 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:55,936 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+c601b3d69b03a5d7da1136e09e9d12f6  sales.csv
+c601b3d69b03a5d7da1136e09e9d12f6  /root/bda/a6/download/sales.csv
+diff: files identical
+085068dfb08943b5c2db9dda94b7d009  app.log
+085068dfb08943b5c2db9dda94b7d009  /root/bda/a6/download/app.log
+=== STEP 6: read from HDFS ===
+--cat--
+2026-11-28 17:33:56,484 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+17:33:48.824257375 INFO event 1
+17:33:48.824507000 INFO event 2
+17:33:48.824740333 INFO event 3
+cat: Unable to write to output stream.
+--tail--
+2026-11-28 17:33:57,008 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+ent 4971
+17:33:49.897702875 INFO event 4972
+17:33:49.897946209 INFO event 4973
+17:33:49.898169959 INFO event 4974
+17:33:49.898382417 INFO event 4975
+17:33:49.898582709 INFO event 4976
+17:33:49.898811417 INFO event 4977
+17:33:49.899017375 INFO event 4978
+17:33:49.899232875 INFO event 4979
+17:33:49.899452459 INFO event 4980
+17:33:49.899651042 INFO event 4981
+17:33:49.899867459 INFO event 4982
+17:33:49.900085834 INFO event 4983
+17:33:49.900281375 INFO event 4984
+17:33:49.900495125 INFO event 4985
+17:33:49.900701584 INFO event 4986
+17:33:49.900918959 INFO event 4987
+17:33:49.901128667 INFO event 4988
+17:33:49.901334750 INFO event 4989
+17:33:49.901536917 INFO event 4990
+17:33:49.901744209 INFO event 4991
+17:33:49.901991250 INFO event 4992
+17:33:49.902247750 INFO event 4993
+17:33:49.902439750 INFO event 4994
+17:33:49.902640500 INFO event 4995
+17:33:49.902853667 INFO event 4996
+17:33:49.903086209 INFO event 4997
+17:33:49.903301500 INFO event 4998
+17:33:49.903500292 INFO event 4999
+17:33:49.903704875 INFO event 5000
+--text--
+2026-11-28 17:33:57,518 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+17:33:48.824257375 INFO event 1
+17:33:48.824507000 INFO event 2
+17:33:48.824740333 INFO event 3
+text: Unable to write to output stream.
+=== STEP 7: timed transfer ===
+recreating local 50MB file for timing
+2026-11-28 17:33:58,119 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+real	0m0.607s
+user	0m1.315s
+sys	0m0.084s
+2026-11-28 17:33:58,714 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/user/25122016/a6/blob50b.bin	MD5-of-0MD5-of-512CRC32C	000002000000000000000000cc001d195444dbf62698f7042cdb1a7d
+=== STEP 8: quotas ===
+2026-11-28 17:33:59,215 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:33:59,680 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:34:00,129 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:34:00,569 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+          10               6       524288000       524220329            1            3              67671 /user/25122016/a6/quota
+2026-11-28 17:34:01,022 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+put: `/user/25122016/a6/quota/f1.csv': File exists
+put: `/user/25122016/a6/quota/f2.csv': File exists
+put: `/user/25122016/a6/quota/f3.csv': File exists
+trying to exceed the 500m space quota with a 600m file:
+2026-11-28 17:34:01,968 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+put: The DiskSpace quota of /user/25122016/a6/quota is exceeded: quota = 524288000 B = 500 MB but diskspace consumed = 536938583 B = 512.06 MB
+2026-11-28 17:34:03,976 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:34:04,462 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-28 17:34:04,950 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+        none             inf            none             inf            1            3              67671 /user/25122016/a6/quota

@@ -1,0 +1,8 @@
+Found 3 items
+-rw-r--r--   1 root supergroup          0 2026-11-30 17:01 /user/25122016/a8/out_2red/_SUCCESS
+-rw-r--r--   1 root supergroup        164 2026-11-30 17:01 /user/25122016/a8/out_2red/part-r-00000
+-rw-r--r--   1 root supergroup        209 2026-11-30 17:01 /user/25122016/a8/out_2red/part-r-00001
+-- words appearing in both parts (expect none) --
+-- lines in each part --
+32
+36

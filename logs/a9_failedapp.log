@@ -1,0 +1,4 @@
+-- applications in a FAILED final state --
+application_1796057234176_0003	streamjob8821407430220372203.jar	           MAPREDUCE	      root	   default	          FINISHED	            FAILED	           100%	http://ubuntu-hadoop:19888/jobhistory/job/job_1796057234176_0003
+
+-- per-attempt diagnostics from the client log --

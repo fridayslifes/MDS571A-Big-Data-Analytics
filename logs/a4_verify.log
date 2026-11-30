@@ -1,0 +1,14 @@
+-- why the earlier md5 differed --
+local a1/sales.csv lines: 1001
+HDFS a4 sales.csv lines:  1004
+The HDFS copy grew because step 7 ran -appendToFile on it, so it is no longer
+byte-identical to the original. A clean file is used to prove the round trip.
+
+-- clean round trip: upload, download, compare --
+ff69196b821919bb39e7984f9daffb5b  roundtrip.csv
+ff69196b821919bb39e7984f9daffb5b  download/roundtrip.csv
+cmp: the downloaded copy is identical to the original
+
+-- and the appended HDFS file, for the record --
+c601b3d69b03a5d7da1136e09e9d12f6  /root/bda/a1/sales.csv
+/user/25122016/a4/input/sales.csv	MD5-of-0MD5-of-512CRC32C	00000200000000000000000097d2c21c636ffe24f950b6e247c502c9

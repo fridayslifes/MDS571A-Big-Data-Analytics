@@ -1,0 +1,14 @@
+-- custom counter block --
+	MyGroup
+		Lines=540
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+
+-- job counters, condensed --
+		Map input records=540
+		Map output records=7020
+		Reduce input groups=68
+		Reduce output records=68

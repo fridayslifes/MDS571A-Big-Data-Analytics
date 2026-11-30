@@ -1,0 +1,119 @@
+Name: Praveen Kumar | Roll: 25122016
+Mon Nov 30 17:12:16 UTC 2026
+=== STEP 1: Java and environment variables ===
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (build 1.8.0_514-8u514-b01~us1-0ubuntu1~22.04.1-b01)
+OpenJDK 64-Bit Server VM (build 25.514-b01, mixed mode)
+JAVA_HOME=/usr/lib/jvm/java-8-openjdk-arm64
+HADOOP_HOME=/opt/hadoop
+PATH contains:
+/usr/lib/jvm/java-8-openjdk-arm64/bin
+/opt/hadoop/bin
+/opt/hadoop/sbin
+/usr/lib/jvm/java-8-openjdk-arm64/bin
+/opt/hadoop/bin
+/opt/hadoop/sbin
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-arm64
+export HADOOP_HOME=/opt/hadoop
+export PATH=$PATH:$JAVA_HOME/bin:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
+
+=== STEP 2: Hadoop version ===
+/opt/hadoop
+0	/opt/hadoop
+Hadoop 3.3.6
+Source code repository https://github.com/apache/hadoop.git -r 1be78238728da9266a4f88195058f08fd012bf9c
+Compiled by ubuntu on 2023-06-18T08:22Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.7.1
+From source with checksum 5652179ad55f76cb287d9c633bb53bbd
+This command was run using /opt/hadoop-3.3.6/share/hadoop/common/hadoop-common-3.3.6.jar
+
+=== STEP 3: passwordless SSH ===
+-rw------- 1 root root  574 Nov 28 15:29 /root/.ssh/authorized_keys
+-rw------- 1 root root 2610 Nov 28 15:29 /root/.ssh/id_rsa
+600 /root/.ssh/authorized_keys
+SSH to localhost works without a password
+
+=== STEP 4: the five config files ===
+--- hadoop-env.sh ---
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-arm64
+export HADOOP_HOME=/opt/hadoop
+export HADOOP_CONF_DIR=$HADOOP_HOME/etc/hadoop
+export HADOOP_OS_TYPE=${HADOOP_OS_TYPE:-$(uname -s)}
+--- core-site.xml ---
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://localhost:9000</value>
+  </property>
+  <property>
+    <name>hadoop.tmp.dir</name>
+    <value>/tmp/hadoop-root</value>
+  </property>
+--- hdfs-site.xml ---
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+  </property>
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/tmp/hadoop-root/dfs/name</value>
+  </property>
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/tmp/hadoop-root/dfs/data</value>
+  </property>
+  <property>
+    <name>dfs.permissions.enabled</name>
+--- mapred-site.xml ---
+  <property>
+    <name>mapreduce.framework.name</name>
+    <value>yarn</value>
+  </property>
+  <property>
+    <name>yarn.app.mapreduce.am.env</name>
+    <value>HADOOP_MAPRED_HOME=/opt/hadoop</value>
+  </property>
+  <property>
+    <name>mapreduce.map.env</name>
+    <value>HADOOP_MAPRED_HOME=/opt/hadoop</value>
+  </property>
+  <property>
+    <name>mapreduce.reduce.env</name>
+--- yarn-site.xml ---
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+  </property>
+  <property>
+    <name>yarn.nodemanager.aux-services.mapreduce.shuffle.class</name>
+    <value>org.apache.hadoop.mapred.ShuffleHandler</value>
+  </property>
+  <property>
+    <name>yarn.resourcemanager.hostname</name>
+    <value>localhost</value>
+  </property>
+<property><name>yarn.resourcemanager.bind.host</name><value>0.0.0.0</value></property>
+
+=== STEP 5: NameNode format (already done once; VERSION proves it) ===
+#Mon Nov 30 16:47:06 GMT 2026
+namespaceID=936406022
+clusterID=CID-a3b4fe7c-6c97-428f-862c-57c01a6bccff
+cTime=1795883075578
+storageType=NAME_NODE
+blockpoolID=BP-1956985016-172.17.0.2-1795883075578
+layoutVersion=-66
+(the format itself was run once before the first start; it is NOT repeated here)
+
+=== STEP 6: start the daemons ===
+2064 SecondaryNameNode
+2615 NodeManager
+10906 Jps
+1868 DataNode
+1708 NameNode
+2301 ResourceManager
+878 JobHistoryServer
+
+=== STEP 8: smoke test ===
+Found 2 items
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:25 /tmp
+drwxr-xr-x   - root supergroup          0 2026-11-28 17:21 /user
