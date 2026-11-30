@@ -3,7 +3,7 @@
 Hadoop lab submission for assignments 1–10: setup, HDFS, MapReduce, Streaming and a large-file comparison. Each assignment is its own Word document in [`submission/`](submission).
 
 <div align="center">
-  <img src="assets/hadoop-cluster.gif" alt="Animated Hadoop cluster diagram">
+  <img src="assets/flux_obsidian_loop.gif" alt="Obsidian Signal animated banner" width="900">
 </div>
 
 ## The ten documents
@@ -22,6 +22,19 @@ The brief asks for one Word file per assignment, named `MDS571A_A<no>_<RollNo>_<
 | 8 | 3 | MapReduce WordCount, example and Java | [`MDS571A_A8_25122016_Praveen_Kumar.docx`](submission/MDS571A_A8_25122016_Praveen_Kumar.docx) |
 | 9 | 3 | Streaming, testing and failure handling | [`MDS571A_A9_25122016_Praveen_Kumar.docx`](submission/MDS571A_A9_25122016_Praveen_Kumar.docx) |
 | 10 | 3 | Large dataset analysis, Linux versus Hadoop | [`MDS571A_A10_25122016_Praveen_Kumar.docx`](submission/MDS571A_A10_25122016_Praveen_Kumar.docx) |
+
+## Visuals
+
+<div align="center">
+  <img src="assets/flux_obsidian_hero.png" alt="Obsidian Signal hero visual" width="900">
+</div>
+
+<table>
+  <tr>
+    <td><img src="assets/flux_obsidian_blocks.png" alt="HDFS blocks visual" width="430"></td>
+    <td><img src="assets/flux_obsidian_mapreduce.png" alt="MapReduce flow visual" width="430"></td>
+  </tr>
+</table>
 
 ## What I used
 
@@ -47,7 +60,9 @@ mr-jobhistory-daemon.sh start historyserver
 
 The Hadoop web screens are at `http://localhost:9870` for HDFS and `http://localhost:8088` for YARN. I captured both of those for the documents.
 
-![Lab illustration](assets/readme_banner_crop.png)
+<div align="center">
+  <img src="assets/readme_banner_flux.png" alt="Obsidian Signal wide banner" width="900">
+</div>
 
 ## What data I worked with
 
