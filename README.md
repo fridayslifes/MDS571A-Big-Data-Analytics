@@ -95,7 +95,7 @@ The ten documents are generated from those same logs and figures by `src/build_a
 | `src/` | The scripts, Java/Python code, and the document builders |
 | `logs/` | The saved terminal output from the real runs |
 | `screenshots/` | Screen captures of the commands, output, and Hadoop web pages |
-| `assets/` | The cover image and the small drawings used in this README |
+| `assets/` | The cover band and the abstract visuals used in this README and on the cover of each document |
 
 `MDS571A_Submission_25122016.xlsx` is kept on my own computer only. The class representative is sharing the submission sheet, so I am not putting a copy here.
 
