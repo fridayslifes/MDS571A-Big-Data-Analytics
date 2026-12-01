@@ -23,6 +23,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "screenshots"
+ASSETS = ROOT / "assets"
 OUT = ROOT / "submission"
 OUT.mkdir(exist_ok=True)
 
@@ -202,6 +203,12 @@ def between(lines, start, end=None, limit=None):
 
 
 def cover(doc, number, title, unit, aim, tools, deliverables):
+    band = ASSETS / "premium_band.jpg"
+    if band.exists():
+        bp = doc.add_paragraph()
+        bp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        bp.paragraph_format.space_after = Pt(10)
+        bp.add_run().add_picture(str(band), width=Inches(6.4))
     para(doc, COURSE, size=11, color=ACCENT, align=WD_ALIGN_PARAGRAPH.CENTER,
          after=2, before=0)
     para(doc, f"Assignment {number}", size=30, bold=True, color=NAVY,
