@@ -23,19 +23,6 @@ The brief asks for one Word file per assignment, named `MDS571A_A<no>_<RollNo>_<
 | 9 | 3 | Streaming, testing and failure handling | [`MDS571A_A9_25122016_Praveen_Kumar.docx`](submission/MDS571A_A9_25122016_Praveen_Kumar.docx) |
 | 10 | 3 | Large dataset analysis, Linux versus Hadoop | [`MDS571A_A10_25122016_Praveen_Kumar.docx`](submission/MDS571A_A10_25122016_Praveen_Kumar.docx) |
 
-## Visuals
-
-<div align="center">
-  <img src="assets/premium_hero.png" alt="Abstract diagram of connected data nodes" width="900">
-</div>
-
-<table>
-  <tr>
-    <td><img src="assets/premium_blocks.png" alt="Blocks spread across storage nodes" width="430"></td>
-    <td><img src="assets/premium_mapreduce.png" alt="Many records feeding one job and fanning out to grouped results" width="430"></td>
-  </tr>
-</table>
-
 ## What I used
 
 I used Docker to build an Ubuntu 22.04 machine with Java 8 and Hadoop 3.3.6. Hadoop runs in pseudo-distributed mode, which means one computer acts as both the storage node and the compute node. All the setup files are in `docker/`.
