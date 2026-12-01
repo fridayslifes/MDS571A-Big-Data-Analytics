@@ -30,10 +30,11 @@ STUDENT = "Praveen Kumar"
 ROLL = "25122016"
 COURSE = "MDS571A Big Data Analytics"
 
-NAVY = RGBColor(24, 43, 72)
-ACCENT = RGBColor(31, 94, 155)
-GREY = RGBColor(96, 106, 120)
-SOFT = RGBColor(120, 132, 148)
+NAVY = RGBColor(15, 39, 68)
+ACCENT = RGBColor(42, 127, 142)
+GOLD = RGBColor(201, 162, 39)
+GREY = RGBColor(107, 114, 128)
+SOFT = RGBColor(130, 138, 148)
 
 
 # ----------------------------------------------------------------------
@@ -114,13 +115,13 @@ def code_block(doc, text, note=None):
     pPr = p._p.get_or_add_pPr()
     shd = OxmlElement("w:shd")
     shd.set(qn("w:val"), "clear")
-    shd.set(qn("w:fill"), "F3F6FA")
+    shd.set(qn("w:fill"), "F7F4EF")
     pPr.append(shd)
     bdr = OxmlElement("w:pBdr")
     left = OxmlElement("w:left")
     left.set(qn("w:val"), "single")
     left.set(qn("w:sz"), "18")
-    left.set(qn("w:color"), "1F5E9B")
+    left.set(qn("w:color"), "2A7F8E")
     left.set(qn("w:space"), "6")
     bdr.append(left)
     pPr.append(bdr)
@@ -164,7 +165,7 @@ def table(doc, headers, rows, widths=None, font=9):
         r.font.size = Pt(font)
         r.font.color.rgb = RGBColor(255, 255, 255)
         shd = OxmlElement("w:shd")
-        shd.set(qn("w:fill"), "1F5E9B")
+        shd.set(qn("w:fill"), "0F2744")
         cell._tc.get_or_add_tcPr().append(shd)
     for row in rows:
         cells = t.add_row().cells
